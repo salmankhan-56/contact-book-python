@@ -1,2 +1,2 @@
-print("Welcome to contact-book-python")
-print("This is the main program file.")
+print("Project: contact-book-python")
+print("Main program executed successfully.")
